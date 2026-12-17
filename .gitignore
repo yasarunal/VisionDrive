@@ -1,0 +1,58 @@
+# Build directories
+build/
+build-release/
+build-debug/
+out/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CMakeUserPresets.json
+
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# AI models
+*.onnx
+*.pt
+*.engine
+*.weights
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# Analysis outputs
+outputs/
+results/
+# Local sample images
+/assets/road.png
